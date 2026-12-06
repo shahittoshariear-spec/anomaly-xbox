@@ -3,6 +3,7 @@ import {StyleSheet, View, ScrollView} from 'react-native';
 import {Text, Card, useTheme} from 'react-native-paper';
 import LinkText from '../components/LinkText';
 import {useGamepadNavigation} from '../utils/useGamepadNavigation';
+import pkg from '../../package.json';
 
 function AboutZhScreen({navigation}: any) {
   const theme = useTheme();
@@ -77,7 +78,7 @@ function AboutZhScreen({navigation}: any) {
             <Text
               variant="labelSmall"
               style={{color: theme.colors.onPrimaryContainer}}>
-              v2.12.0
+              v{pkg.version}
             </Text>
           </View>
         </View>

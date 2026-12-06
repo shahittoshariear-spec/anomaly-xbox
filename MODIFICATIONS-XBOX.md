@@ -205,3 +205,14 @@ this project is for: picking an Xbox and starting remote play.
 - `ThemePicker`: 3 × 2 swatch grid with selection ring and check mark (contrast-aware),
   keeping the accent wash and preview.
 - `SettingRow`: taller rows, 16 pt titles, tighter description text.
+
+## v3.6.0 — icon refresh and version fix
+
+- Replaced the Android launcher resources with the new Anomaly Xbox icon set:
+  adaptive background/foreground/monochrome vectors, `mipmap-anydpi-v26`, density PNGs
+  (mdpi–xxxhdpi), round icons and notification icons.
+- Regenerated `src/assets/anomaly-logo.png` from the new foreground (cropped, transparent)
+  for the home wordmark, sign-in card and launch animation; replaced `docs/logo.png`.
+- `pages/About.tsx`, `pages/AboutZh.tsx`: version badge reads `package.json` at build time
+  instead of the hard-coded `v2.12.0`.
+- `package.json` / `android/app/build.gradle`: 3.6.0 (versionCode 9).
